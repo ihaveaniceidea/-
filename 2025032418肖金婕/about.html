@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="关于肖金婕 - 软件工程专业大一学生">
+    <meta name="author" content="肖金婕">
+    <title>关于我 - 肖金婕</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- ==================== 导航栏 ==================== -->
+    <header class="header">
+        <nav class="nav-container">
+            <a href="index.html" class="nav-logo">肖金婕<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="about.html">关于我</a></li>
+                <li><a href="contact.html">联系我</a></li>
+            </ul>
+            <button class="nav-toggle" aria-label="菜单">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- ==================== 主要内容 ==================== -->
+    <main class="main-content">
+
+        <!-- 个人简介区域 - 弹性布局 + 浮动定位 -->
+        <section class="about-hero">
+            <div class="about-avatar">
+                <img src="images/avatar.jpg" alt="肖金婕的头像">
+            </div>
+            <div class="about-info">
+                <h1>肖金婕</h1>
+                <span class="major-tag">软件工程专业</span>
+                <p>
+                    你好！我是肖金婕，目前是一名软件工程专业的大一学生。
+                    我对编程和技术充满热情，正在努力学习各种编程语言和
+                    开发工具。我相信技术可以改变世界，也希望通过自己的
+                    努力，在未来成为一名优秀的软件工程师。
+                </p>
+                <p>
+                    除了专业学习外，骑行和阅读是我生活中不可或缺的部分。
+                    骑行让我保持健康的身体和积极的心态，阅读则让我不断
+                    拓宽视野、丰富内心。我相信只有全面发展，才能在技术
+                    的道路上走得更远。
+                </p>
+            </div>
+        </section>
+
+        <!-- 技能展示 - 网格布局 -->
+        <section>
+            <h2 class="section-title">专业技能</h2>
+            <p class="section-subtitle">正在学习和掌握的技术</p>
+            <div class="skills-grid">
+                <!-- 技能1 -->
+                <div class="skill-card">
+                    <span class="skill-icon">🌐</span>
+                    <h4>HTML5 & CSS3</h4>
+                    <div class="skill-bar">
+                        <div class="skill-bar-fill" data-width="75%" style="width: 75%;"></div>
+                    </div>
+                </div>
+                <!-- 技能2 -->
+                <div class="skill-card">
+                    <span class="skill-icon">📜</span>
+                    <h4>JavaScript</h4>
+                    <div class="skill-bar">
+                        <div class="skill-bar-fill" data-width="60%" style="width: 60%;"></div>
+                    </div>
+                </div>
+                <!-- 技能3 -->
+                <div class="skill-card">
+                    <span class="skill-icon">🔧</span>
+                    <h4>C语言</h4>
+                    <div class="skill-bar">
+                        <div class="skill-bar-fill" data-width="70%" style="width: 70%;"></div>
+                    </div>
+                </div>
+                <!-- 技能4 -->
+                <div class="skill-card">
+                    <span class="skill-icon">📖</span>
+                    <h4>大学英语</h4>
+                    <div class="skill-bar">
+                        <div class="skill-bar-fill" data-width="55%" style="width: 55%;"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 学习经历时间线 -->
+        <section>
+            <h2 class="section-title">学习经历</h2>
+            <p class="section-subtitle">一步一个脚印的成长轨迹</p>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <h3>大学阶段 · 软件工程专业</h3>
+                    <p>2025年至今 | 系统学习计算机基础课程，包括程序设计、数据结构、计算机组成原理等核心知识。</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>高中阶段 · 理科方向</h3>
+                    <p>2022年 - 2025年 | 打下扎实的数理基础，对计算机科学产生了浓厚兴趣，并以此为目标努力。</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>兴趣萌芽</h3>
+                    <p>初中时期 | 第一次接触编程，通过Scratch图形化编程感受到了创造的乐趣，从此对编程产生了浓厚兴趣。</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ==================== 页脚 ==================== -->
+    <footer class="footer">
+        <p>&copy; 2026 <span class="footer-name">肖金婕</span> | 学号：2025032418</p>
+        <p>软件工程专业 · 个人主页</p>
+    </footer>
+
+    <!-- ==================== 返回顶部按钮 ==================== -->
+    <button id="backToTop" class="back-to-top" title="返回顶部" aria-label="返回顶部">↑</button>
+
+    <!-- ==================== JavaScript ==================== -->
+    <script src="js/main.js"></script>
+</body>
+</html>

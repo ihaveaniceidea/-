@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="肖金婕的个人主页 - 软件工程专业大一学生">
+    <meta name="author" content="肖金婕">
+    <title>个人主页 - 肖金婕</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- ==================== 导航栏 ==================== -->
+    <header class="header">
+        <nav class="nav-container">
+            <a href="index.html" class="nav-logo">肖金婕<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="about.html">关于我</a></li>
+                <li><a href="contact.html">联系我</a></li>
+            </ul>
+            <button class="nav-toggle" aria-label="菜单">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- ==================== 主要内容 ==================== -->
+    <main class="main-content">
+
+        <!-- Hero 区域 - 弹性布局 -->
+        <section class="hero">
+            <div class="hero-text">
+                <p class="greeting">👋 你好，我是</p>
+                <h1>肖金婕</h1>
+                <h2>软件工程 · 大一学生</h2>
+                <p class="hero-desc">
+                    热爱编程与设计，喜欢在代码中探索无限可能。
+                    课余时间热爱骑⾏和阅读，在运动和书籍中找到生活
+                    的平衡与乐趣。期待在未来的学习旅程中不断成长。
+                </p>
+                <div>
+                    <a href="about.html" class="btn btn-primary">了解更多</a>
+                    <a href="contact.html" class="btn btn-outline">联系我</a>
+                </div>
+            </div>
+            <div class="hero-avatar">
+                <img src="images/avatar.jpg" alt="肖金婕的头像">
+            </div>
+        </section>
+
+        <!-- 亮点卡片区域 - 网格布局 -->
+        <section>
+            <h2 class="section-title">我的方向</h2>
+            <p class="section-subtitle">探索技术世界，追求全面发展</p>
+            <div class="highlights-grid">
+                <!-- 卡片1 -->
+                <article class="highlight-card">
+                    <span class="card-icon">💻</span>
+                    <h3>专业学习</h3>
+                    <p>
+                        软件工程专业在读，系统学习编程基础、数据结构、
+                        算法设计等核心课程，为未来技术之路打下坚实基础。
+                    </p>
+                </article>
+                <!-- 卡片2 -->
+                <article class="highlight-card">
+                    <span class="card-icon">🚴</span>
+                    <h3>骑行爱好</h3>
+                    <p>
+                        热爱户外骑行运动，周末喜欢沿着城市绿道和郊外
+                        公路骑行，既锻炼身体，也能在路途中放松心情。
+                    </p>
+                </article>
+                <!-- 卡片3 -->
+                <article class="highlight-card">
+                    <span class="card-icon">📚</span>
+                    <h3>阅读时光</h3>
+                    <p>
+                        喜欢阅读各类书籍，从文学经典到科技前沿，
+                        在文字的世界里汲取知识与灵感，开阔视野。
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- 爱好展示区域 - 弹性布局 + 浮动定位 -->
+        <section class="hobbies-section">
+            <h2 class="section-title">课余生活</h2>
+            <p class="section-subtitle">劳逸结合，让生活更加丰富多彩</p>
+            <div class="hobbies-container">
+                <!-- 骑行 -->
+                <div class="hobby-item">
+                    <img src="images/cycling.jpg" alt="骑行爱好">
+                    <div class="hobby-info">
+                        <span class="float-badge">🏆 最爱</span>
+                        <h3>骑行探索</h3>
+                        <p>
+                            每个周末，一辆单车、一条未知的路线，就是我
+                            最好的解压方式。骑行让我感受到风的自由和城市的
+                            脉动，也让我学会了坚持与耐力。
+                        </p>
+                    </div>
+                </div>
+                <!-- 阅读 -->
+                <div class="hobby-item">
+                    <img src="images/reading.jpg" alt="阅读爱好">
+                    <div class="hobby-info">
+                        <span class="float-badge">📖 日常</span>
+                        <h3>沉浸阅读</h3>
+                        <p>
+                            在安静的午后，泡一杯茶，翻开一本好书，
+                            是我一天中最惬意的时光。从小说到技术书籍，
+                            阅读带我领略不同的世界与思想。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ==================== 页脚 ==================== -->
+    <footer class="footer">
+        <p>&copy; 2026 <span class="footer-name">肖金婕</span> | 学号：2025032418</p>
+        <p>软件工程专业 · 个人主页</p>
+    </footer>
+
+    <!-- ==================== 返回顶部按钮 ==================== -->
+    <button id="backToTop" class="back-to-top" title="返回顶部" aria-label="返回顶部">↑</button>
+
+    <!-- ==================== JavaScript ==================== -->
+    <script src="js/main.js"></script>
+</body>
+</html>
